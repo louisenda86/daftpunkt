@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daft Punk Archive - Discography</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="discography">
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="scan-layer" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="index.html">daft punk</a>
+      <nav class="mainnav" aria-label="Main pages">
+        <a href="index.html" data-nav="timeline">Timeline</a>
+        <a href="history.html" data-nav="history">History</a>
+        <a href="discography.html" data-nav="discography">Discography</a>
+        <a href="archive.html" data-nav="archive">Archive</a>
+        <a href="about.html" data-nav="about">About</a>
+      </nav>
+      <div class="top-controls">
+        <button class="icon-btn" data-audio-toggle aria-pressed="false" title="Ambient sound"><span></span></button>
+        <button class="icon-btn" data-theme-toggle aria-pressed="false" title="Dark or light mode"><span></span></button>
+        <button class="icon-btn" data-effects-open aria-label="Open CRT panel" title="CRT panel"><span></span></button>
+      </div>
+    </header>
+    <main class="subpage">
+      <section class="sub-hero">
+        <img src="assets/daft-punk-reference.png" alt="Daft Punk neon archive reference artwork">
+        <div>
+          <p class="kicker">Discography</p>
+          <h1>Catalog Console</h1>
+          <p class="lead">Select a record tile to retune the player and shift the archive pulse.</p>
+        </div>
+      </section>
+      <section class="album-grid page-band">
+        <button class="album-card" data-track="homework"><span class="album-art red">DP</span><strong>Homework</strong><small>1997</small></button>
+        <button class="album-card" data-track="discovery"><span class="album-art chrome">DP</span><strong>Discovery</strong><small>2001</small></button>
+        <button class="album-card" data-track="human"><span class="album-art mono">TV</span><strong>Human After All</strong><small>2005</small></button>
+        <button class="album-card" data-track="alive"><span class="album-art prism">97</span><strong>Alive 1997</strong><small>1997</small></button>
+        <button class="album-card" data-track="alive"><span class="album-art prism blue">07</span><strong>Alive 2007</strong><small>2007</small></button>
+        <button class="album-card" data-track="tron"><span class="album-art tron">TRON</span><strong>TRON: Legacy</strong><small>2010</small></button>
+        <button class="album-card" data-track="ram"><span class="album-art helmet">RAM</span><strong>Random Access Memories</strong><small>2013</small></button>
+        <button class="album-card" data-track="epilogue"><span class="album-art green">VOL.1</span><strong>Musique Vol. 1</strong><small>1993 - 2005</small></button>
+      </section>
+    </main>
+    <aside class="effects-panel" aria-label="CRT and grain controls">
+      <div class="panel-head"><h2>CRT</h2><button class="panel-close" data-effects-close aria-label="Close effects panel"></button></div>
+      <label><span>Grain</span><input type="range" min="0" max="1" step="0.05" value="0.45" data-effect="grain"></label>
+      <label><span>Scan</span><input type="range" min="0" max="1" step="0.05" value="0.55" data-effect="scan"></label>
+      <label><span>Glow</span><input type="range" min="0" max="1" step="0.05" value="0.62" data-effect="glow"></label>
+      <button class="small-command" data-crt-toggle aria-pressed="true">CRT On</button>
+    </aside>
+    <footer class="music-dock compact">
+      <div class="dock-label">Album Player</div>
+      <button class="transport" data-player-toggle aria-label="Play or pause"></button>
+      <div class="track-readout"><span data-track-title>BPM 120.00</span><div class="progress"><span data-progress></span></div></div>
+      <div class="track-buttons"><button data-track="homework">Homework</button><button data-track="discovery">Discovery</button><button data-track="ram">RAM</button></div>
+    </footer>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daft Punk Archive - Timeline</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="timeline">
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="scan-layer" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Daft Punk Archive home">daft punk</a>
+      <nav class="mainnav" aria-label="Main pages">
+        <a href="index.html" data-nav="timeline">Timeline</a>
+        <a href="history.html" data-nav="history">History</a>
+        <a href="discography.html" data-nav="discography">Discography</a>
+        <a href="archive.html" data-nav="archive">Archive</a>
+        <a href="about.html" data-nav="about">About</a>
+      </nav>
+      <div class="top-controls" aria-label="Audio theme and effects controls">
+        <button class="icon-btn" data-audio-toggle aria-pressed="false" title="Ambient sound"><span></span></button>
+        <button class="icon-btn" data-theme-toggle aria-pressed="false" title="Dark or light mode"><span></span></button>
+        <button class="icon-btn" data-effects-open aria-label="Open CRT panel" title="CRT panel"><span></span></button>
+      </div>
+    </header>
+
+    <aside class="side-rail left-rail" aria-label="Archive signal">
+      <span class="rail-orb"></span>
+      <p>Music is forever</p>
+      <span class="rail-bars"></span>
+    </aside>
+
+    <aside class="side-rail right-rail" aria-label="Volume meter">
+      <span class="meter-stack"></span>
+      <p>VOL</p>
+      <button class="rail-btn" data-player-toggle aria-label="Toggle player"></button>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <img src="assets/daft-punk-reference.png" alt="Daft Punk neon archive reference artwork" class="hero-image">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="kicker">The official archive & experience</p>
+          <h1>Daft Punk</h1>
+          <p class="lead">Relive the journey. Explore the sound. The signal is still moving.</p>
+          <button class="play-cta" data-track="alive">Play Intro</button>
+        </div>
+        <div class="scroll-mark">Scroll to explore</div>
+      </section>
+
+      <section class="timeline-console page-band">
+        <div class="section-label">
+          <h2>Timeline</h2>
+          <p>1993 - 2021</p>
+        </div>
+        <div class="wave-line" aria-hidden="true"></div>
+        <div class="year-grid">
+          <button class="year-node active" data-track="formation"><strong>1993</strong><span>Formation</span></button>
+          <button class="year-node" data-track="homework"><strong>1997</strong><span>Homework</span></button>
+          <button class="year-node" data-track="discovery"><strong>2001</strong><span>Discovery</span></button>
+          <button class="year-node" data-track="human"><strong>2005</strong><span>Human After All</span></button>
+          <button class="year-node" data-track="alive"><strong>2007</strong><span>Alive 2007</span></button>
+          <button class="year-node" data-track="tron"><strong>2010</strong><span>TRON: Legacy</span></button>
+          <button class="year-node" data-track="ram"><strong>2013</strong><span>Memories</span></button>
+          <button class="year-node" data-track="epilogue"><strong>2021</strong><span>Epilogue</span></button>
+        </div>
+      </section>
+
+      <section class="page-band split-layout">
+        <div class="section-label">
+          <h2>Signal Rooms</h2>
+          <p>Live modules</p>
+        </div>
+        <article class="signal-card wide">
+          <h3>Neon City Transmission</h3>
+          <p>The reference artwork drives the page atmosphere: chrome, rain, pink signage, blue haze, and gold metering.</p>
+          <div class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </article>
+        <article class="signal-card">
+          <h3>Ambient Layer</h3>
+          <p>A low synth bed opens after the first audio action and keeps the archive humming.</p>
+          <button class="small-command" data-audio-toggle>Signal</button>
+        </article>
+        <article class="signal-card">
+          <h3>CRT Grain</h3>
+          <p>Panel controls tune the display glare, grain field, and scanline density.</p>
+          <button class="small-command" data-effects-open>Panel</button>
+        </article>
+      </section>
+    </main>
+
+    <aside class="effects-panel" aria-label="CRT and grain controls">
+      <div class="panel-head">
+        <h2>CRT</h2>
+        <button class="panel-close" data-effects-close aria-label="Close effects panel"></button>
+      </div>
+      <label><span>Grain</span><input type="range" min="0" max="1" step="0.05" value="0.45" data-effect="grain"></label>
+      <label><span>Scan</span><input type="range" min="0" max="1" step="0.05" value="0.55" data-effect="scan"></label>
+      <label><span>Glow</span><input type="range" min="0" max="1" step="0.05" value="0.62" data-effect="glow"></label>
+      <button class="small-command" data-crt-toggle aria-pressed="true">CRT On</button>
+    </aside>
+
+    <footer class="music-dock">
+      <div class="patch-cables" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="dock-label">Analog Synthesiser System</div>
+      <div class="mini-spectrum" aria-hidden="true"></div>
+      <button class="transport" data-player-toggle aria-label="Play or pause"></button>
+      <div class="track-readout">
+        <span data-track-title>BPM 120.00</span>
+        <div class="progress"><span data-progress></span></div>
+      </div>
+      <div class="track-buttons">
+        <button data-track="homework">Homework</button>
+        <button data-track="discovery">Discovery</button>
+        <button data-track="ram">RAM</button>
+      </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
